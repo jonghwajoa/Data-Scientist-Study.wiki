@@ -6,3 +6,10 @@
 ## 배열 프로퍼티
 - dtype
 - shape
+- reshape
+- arange
+- astype
+```py
+array_int = np.array([1,2,3])
+array_float = array_int.astype('float64')
+```
